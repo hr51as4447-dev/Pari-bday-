@@ -1,0 +1,158 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff6ec7,#8b5cf6,#111);
+background-size:300% 300%;
+animation:bg 10s infinite alternate;
+color:white;
+overflow-x:hidden;
+text-align:center;
+}
+
+@keyframes bg{
+0%{background-position:left;}
+100%{background-position:right;}
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:25px;
+}
+
+.hero h1{
+font-size:48px;
+font-family:'Pacifico',cursive;
+color:#fff;
+text-shadow:0 0 20px hotpink;
+animation:glow 2s infinite alternate;
+}
+
+.hero h2{
+font-size:22px;
+margin-bottom:10px;
+}
+
+.hero h3{
+font-size:34px;
+margin:15px 0;
+color:#ffd700;
+}
+
+.quote{
+max-width:700px;
+line-height:1.8;
+font-size:18px;
+margin-top:20px;
+}
+
+button{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:40px;
+background:#ff1493;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.4s;
+box-shadow:0 0 20px hotpink;
+}
+
+button:hover{
+transform:scale(1.08);
+background:#ff4da6;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:18px;
+padding:50px 20px;
+}
+
+.gallery img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:20px;
+border:4px solid rgba(255,255,255,.4);
+transition:.5s;
+box-shadow:0 0 20px rgba(255,255,255,.3);
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.message{
+padding:50px 25px;
+}
+
+.message h2{
+font-size:38px;
+margin-bottom:25px;
+color:#ffd700;
+}
+
+.message p{
+font-size:19px;
+line-height:2;
+max-width:800px;
+margin:auto;
+background:rgba(255,255,255,.1);
+padding:25px;
+border-radius:20px;
+backdrop-filter:blur(12px);
+}
+
+footer{
+padding:30px;
+font-size:18px;
+color:#ddd;
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px hotpink;
+}
+to{
+text-shadow:0 0 35px deeppink;
+}
+}
+
+@media(max-width:700px){
+
+.hero h1{
+font-size:34px;
+}
+
+.hero h3{
+font-size:24px;
+}
+
+.quote{
+font-size:16px;
+}
+
+.message h2{
+font-size:28px;
+}
+
+.message p{
+font-size:16px;
+}
+
+.gallery img{
+height:220px;
+}
+
+}
